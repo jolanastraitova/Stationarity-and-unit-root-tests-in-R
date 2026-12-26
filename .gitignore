@@ -1,0 +1,22 @@
+# RStudio files
+.Rhistory
+.RData
+.Ruserdata
+.Rproj.user/
+
+# Temporary and log files
+*.log
+*.tmp
+*.bak
+
+# LaTeX auxiliary files
+*.aux
+*.out
+*.toc
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+
+# Operating system files
+.DS_Store
+Thumbs.db
